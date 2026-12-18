@@ -1,0 +1,22 @@
+# CLIMF environment used for the article (Python 3.13.18, CPU only). thrember from FutureComputing4AI/EMBER2024 commit 0ef753e.
+hf-xet==1.8.2
+huggingface_hub==2.7.0
+ijson==3.6.0
+lightgbm==4.7.0
+matplotlib==3.11.2
+numpy==2.5.3
+pandas==3.0.5
+pefile==2024.8.26
+py7zr==1.1.4
+pyarrow==26.0.1
+PyYAML==6.0.3
+requests==2.34.2
+scikit-learn==1.10.0
+scipy==1.18.1
+signify==0.9.3
+sympy==1.14.0
+thrember==0.1.0
+torch==2.15.0+cpu
+xgboost==3.4.1
+python-docx==1.2.0
+pytest==9.1.1

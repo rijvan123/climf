@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article and the software as below."
+title: "CLIMF: A Continual Learning-Based Intelligent Malware Forensics Framework for Zero-Day Threat Discovery, Polymorphic Behaviour Profiling, and Automated Cyberattack Evidence Analysis"
+abstract: "Code, schemas, task definitions and results for CLIMF, a continual learning-based intelligent malware forensics framework for zero-day threat discovery, polymorphic behaviour profiling and automated cyberattack evidence analysis."
+type: software
+version: 1.0.0
+date-released: "2026-12-16"
+license: MIT
+doi: 10.5281/zenodo.25392647
+repository-code: "https://github.com/rijvan123/climf"
+keywords:
+  - "continual learning"
+  - "zero-day malware"
+  - "behaviour profiling"
+  - "conformal prediction"
+  - "digital forensics"
+  - "MITRE ATT&CK"
+authors:
+  - family-names: Beg
+    given-names: Rijvan
+    email: rijvan.beg@gmail.com
+    affiliation: "Department of Computer Science and Engineering, SRM University-AP, Amaravati-522240, Andhra Pradesh, India"
+preferred-citation:
+  type: article
+  title: "A Continual Learning-Based Intelligent Malware Forensics Framework for Zero-Day Threat Discovery, Polymorphic Behaviour Profiling, and Automated Cyberattack Evidence Analysis"
+  journal: "International Journal of Machine Learning and Cybernetics"
+  authors:
+    - family-names: Beg
+      given-names: Rijvan
+      email: rijvan.beg@gmail.com
+      affiliation: "Department of Computer Science and Engineering, SRM University-AP, Amaravati-522240, Andhra Pradesh, India"
+  year: 2026

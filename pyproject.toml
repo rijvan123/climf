@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "climf"
+version = "1.0.0"
+description = "CLIMF: continual learning-based intelligent malware forensics framework (code for the article submitted to the International Journal of Machine Learning and Cybernetics)"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+authors = [{ name = "Rijvan Beg", email = "rijvan.beg@gmail.com" }]
+keywords = ["continual learning", "zero-day malware", "behaviour profiling", "conformal prediction", "digital forensics", "MITRE ATT&CK"]
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent", "Topic :: Security"]
+dependencies = ["numpy>=2.0", "pandas>=2.2", "scipy>=1.13", "scikit-learn>=1.5", "torch>=2.3", "pyarrow>=16", "matplotlib>=3.9", "lightgbm>=4.3", "xgboost>=2.0"]
+
+[project.optional-dependencies]
+data = ["ijson>=3.3", "PyYAML>=6.0", "py7zr>=0.21", "huggingface_hub>=0.23", "requests>=2.31"]
+paper = ["python-docx>=1.1", "pillow>=10"]
+test = ["pytest>=8"]
+
+[project.urls]
+Homepage = "https://github.com/rijvan123/climf"
+Archive = "https://doi.org/10.5281/zenodo.25392647"
+
+[tool.setuptools]
+packages = ["climf"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
