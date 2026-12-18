@@ -1,0 +1,58 @@
+{
+  
+"title": "CLIMF: A Continual Learning-Based Intelligent Malware Forensics Framework for Zero-Day Threat Discovery, Polymorphic Behaviour Profiling, and Automated Cyberattack Evidence Analysis",
+  
+"upload_type": "software",
+  
+"version": "1.0.0",
+  
+"description": "<p>Code, schemas, task definitions, result tables and logs for CLIMF, a continual learning-based intelligent malware forensics framework, accompanying the article \"A Continual Learning-Based Intelligent Malware Forensics Framework for Zero-Day Threat Discovery, Polymorphic Behaviour Profiling, and Automated Cyberattack Evidence Analysis\" submitted to the International Journal of Machine Learning and Cybernetics. No raw datasets or malware samples are redistributed.</p>",
+  
+"creators": [
+    
+{
+      
+"name": "Beg, Rijvan",
+      
+"affiliation": "SRM University-AP, Amaravati, Andhra Pradesh, India"
+    
+}
+  
+],
+  
+"keywords": [
+    
+"continual learning",
+    
+"zero-day malware",
+    
+"behaviour profiling",
+    
+"conformal prediction",
+    
+"digital forensics",
+    
+"MITRE ATT&CK"
+  
+],
+  
+"license": "MIT",
+  
+"access_right": "open",
+  
+"related_identifiers": [
+    
+{
+      
+"identifier": "https://github.com/rijvan123/climf",
+      
+"relation": "isSupplementTo",
+      
+"resource_type": "software"
+    
+}
+  
+],
+  
+"notes": "Author: Rijvan Beg, Department of Computer Science and Engineering, SRM University-AP, Amaravati-522240, Andhra Pradesh, India. E-mail: rijvan.beg@gmail.com. GitHub and Zenodo: rijvan123. Evidence-ledger head hash (SHA-256): a3f4bf3587e39aaab6674303d94cfee492dfead0ccab47271579498ad0b85bb8."
+}
