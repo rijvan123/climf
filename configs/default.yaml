@@ -1,0 +1,14 @@
+# Default CLIMF hyper-parameters (scripts/experiments/run_stream.py flags; article Sect. 3-4)
+latent_dim: 64          # d
+softmax_temperature: 16 # T_s (runs used --Ts 16)
+alpha: 0.05             # nominal false-rejection rate of the weighted conformal threshold
+label_budget: 50        # B = min(50, 1 % of the task)
+min_cluster_size: 10    # m for HDBSCAN discovery
+replay_per_class: 200   # R synthetic latents per class and task
+lambda_replay: 1.0      # lambda_r
+lambda_zero_day: 0.5    # lambda_z
+lambda_distill: 1.0     # lambda_d
+memory_budget_mb: 20.0  # replay-memory cap for buffer-based baselines
+epochs: 10
+seeds: [0, 1, 2, 3, 4]
+held_out_rate: 0.3      # share of eligible new families held out by name
