@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CLIMF evidence timeline (fixed at S2, 14 Dec 2026)",
+  "type": "object",
+  "required": ["timeline_id", "subject", "attack_version", "model_version_hash", "entries", "gaps", "ledger_entry_hash"],
+  "properties": {
+    "timeline_id": {"type": "string"},
+    "subject": {
+      "type": "object",
+      "required": ["kind", "id_hash"],
+      "properties": {
+        "kind": {"enum": ["sample", "attack_episode"]},
+        "id_hash": {"type": "string", "description": "SHA-256 of the sample, or of the episode's ordered log-file hashes"},
+        "stream": {"type": "string"},
+        "verdict": {"enum": ["known", "zero-day (rejected)", "candidate - unverified", "confirmed", "benign"]},
+        "family_or_cluster": {"type": ["string", "null"]}
+      }
+    },
+    "attack_version": {"const": "Enterprise ATT&CK v20.1"},
+    "model_version_hash": {"type": "string"},
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["order", "tactic_id", "technique_id", "confidence", "evidence", "basis"],
+        "properties": {
+          "order": {"type": "integer", "minimum": 1},
+          "time": {"type": ["string", "null"], "format": "date-time", "description": "First supporting timestamp from the logs or trace; null when only order is known"},
+          "tactic_id": {"type": "string", "pattern": "^TA[0-9]{4}$"},
+          "technique_id": {"type": "string", "pattern": "^T[0-9]{4}(\\.[0-9]{3})?$"},
+          "confidence": {"type": "number", "minimum": 0, "maximum": 1, "description": "Eq. (13) noisy-OR of detector, signature and telemetry evidence"},
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["item_hash", "source"],
+              "properties": {
+                "item_hash": {"type": "string"},
+                "source": {"enum": ["detector", "cape_signature", "capa_capability", "api_call", "event_log", "profile_match"]},
+                "weight": {"type": "number"}
+              }
+            }
+          },
+          "basis": {"enum": ["observed", "inferred-from-profile"], "description": "inferred-from-profile entries are never presented as observed"}
+        }
+      }
+    },
+    "gaps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["kind", "between_orders"],
+        "properties": {
+          "kind": {"enum": ["log_cleared", "logging_disabled", "file_deleted", "timestamp_inconsistent", "missing_source", "packing"]},
+          "related_technique": {"type": ["string", "null"], "examples": ["T1685.005", "T1685.001", "T1685", "T1690", "T1070.004", "T1070.006", "T1027.002"]},
+          "between_orders": {"type": "array", "items": {"type": "integer"}},
+          "label": {"enum": ["observed", "simulated"]}
+        }
+      }
+    },
+    "ledger_entry_hash": {"type": "string"}
+  }
+}

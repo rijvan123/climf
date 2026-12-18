@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Variant cluster assignment (climf.variant_clusters.build)",
+  "description": "Per sample: variant cluster within its family (connected components of Jaccard similarity >= 0.8 between behaviour-token sets) and a 60/20/20 split of each family's clusters into train, val and unseen_test (families with at least three clusters).",
+  "type": "object",
+  "required": [
+    "family",
+    "variant_cluster",
+    "variant_split"
+  ],
+  "properties": {
+    "family": {
+      "type": "string"
+    },
+    "variant_cluster": {
+      "type": "string",
+      "pattern": "^.+::c[0-9]+$"
+    },
+    "variant_split": {
+      "enum": [
+        "train",
+        "val",
+        "unseen_test",
+        "none"
+      ]
+    }
+  }
+}

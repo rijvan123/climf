@@ -1,0 +1,48 @@
+{
+ "seed": 0,
+ "entries": 1040,
+ "chain_verifies": true,
+ "label": "measured",
+ "tamper": {
+  "field_edit": {
+   "trials": 1000,
+   "detected_rate": 1.0,
+   "detected_rate_with_anchor": 1.0,
+   "localised_rate": 1.0
+  },
+  "delete": {
+   "trials": 1000,
+   "detected_rate": 1.0,
+   "detected_rate_with_anchor": 1.0,
+   "localised_rate": 1.0
+  },
+  "insert_forged": {
+   "trials": 1000,
+   "detected_rate": 1.0,
+   "detected_rate_with_anchor": 1.0,
+   "localised_rate": 1.0
+  },
+  "swap": {
+   "trials": 1000,
+   "detected_rate": 1.0,
+   "detected_rate_with_anchor": 1.0,
+   "localised_rate": 1.0
+  },
+  "payload_substitution": {
+   "trials": 1000,
+   "detected_rate": 1.0,
+   "detected_rate_with_anchor": 1.0,
+   "localised_rate": 1.0
+  },
+  "truncate_tail": {
+   "trials": 1000,
+   "detected_rate": 0.0,
+   "detected_rate_with_anchor": 1.0,
+   "localised_rate": null
+  }
+ },
+ "verify_ms_per_1000_entries": 7.476359605789185,
+ "replay_artefacts_found": 0,
+ "replay_artefacts_match": 0,
+ "seconds": 60.5
+}

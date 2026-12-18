@@ -1,0 +1,12 @@
+{
+ "entries_before": 1040,
+ "entries_after": 1948,
+ "appended": 908,
+ "chain_verifies": true,
+ "found": 908,
+ "match": 908,
+ "append_ms_per_entry_incl_hashing": 0.04,
+ "verify_ms_total": 16.4,
+ "head_hash": "a3f4bf3587e39aaab6674303d94cfee492dfead0ccab47271579498ad0b85bb8",
+ "label": "measured"
+}

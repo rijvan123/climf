@@ -1,0 +1,25 @@
+{
+  "description": "Simulated anti-forensic stress masks applied to each D3 test episode (scripts/experiments/timeline.py, apply_mask). Labelled simulated.",
+  "masks": [
+    {
+      "name": "log_cleared",
+      "operation": "remove all events before a random cut point",
+      "attack_v20_1": "T1685.005 Clear Windows Event Logs"
+    },
+    {
+      "name": "logging_disabled",
+      "operation": "remove every event of one randomly chosen channel",
+      "attack_v20_1": "T1685.001 Disable or Modify Windows Event Log"
+    },
+    {
+      "name": "file_deleted",
+      "operation": "remove file-creation and file-deletion telemetry (Sysmon event IDs 11, 23, 26)",
+      "attack_v20_1": "T1070.004 File Deletion"
+    },
+    {
+      "name": "timestomp",
+      "operation": "shift a random 20 % of timestamps back by 1-29 days",
+      "attack_v20_1": "T1070.006 Timestomp"
+    }
+  ]
+}

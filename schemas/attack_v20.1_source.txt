@@ -1,0 +1,1 @@
+enterprise-attack-20.1.json sha256 539a843a7b53ed9749740b2123dddae3726b1a4831841c32aca740b011b910b5 (raw.githubusercontent.com/mitre-attack/attack-stix-data, fetched 14 Dec 2026)

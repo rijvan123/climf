@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CLIMF hash-chained ledger entry, Eq. (14): h_i = SHA-256(canonical_json(e_i) || h_{i-1})",
+  "type": "object",
+  "required": ["index", "timestamp_utc", "kind", "payload_hash", "prev_hash", "entry_hash"],
+  "properties": {
+    "index": {"type": "integer", "minimum": 0},
+    "timestamp_utc": {"type": "string", "format": "date-time"},
+    "kind": {"enum": ["input_file", "task_open", "drift_test", "model_version", "verdict_batch", "candidate_family", "analyst_confirmation", "profile_update", "conformal_threshold", "timeline", "report"]},
+    "payload_hash": {"type": "string", "description": "SHA-256 of the artefact (file, model state_dict, JSON result)"},
+    "payload_ref": {"type": "string", "description": "Relative path of the artefact in the evidence store"},
+    "task": {"type": ["integer", "null"]},
+    "label": {"enum": ["observed", "synthetic", "simulated", "candidate - unverified", "confirmed", "n/a"]},
+    "prev_hash": {"type": "string", "description": "64 zeros for index 0"},
+    "entry_hash": {"type": "string"}
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CLIMF behaviour profile P_{c,t} (fixed at S2, 14 Dec 2026)",
+  "type": "object",
+  "required": ["family_id", "task", "status", "vocabulary_version", "n_samples", "n_variant_clusters", "profile", "stability", "drift", "model_version_hash", "ledger_entry_hash"],
+  "properties": {
+    "family_id": {"type": "string", "description": "Known family label, or candidate-family id 'cand-<stream>-<task>-<k>'"},
+    "task": {"type": "integer", "minimum": 1},
+    "status": {"enum": ["known", "candidate - unverified", "confirmed"]},
+    "stream": {"enum": ["D1-EMBER2024", "D2-WinMET", "D4-QuoVadis", "D5-AvastCTU"]},
+    "vocabulary_version": {"type": "string", "description": "SHA-256 of the token vocabulary file fitted on tasks <= t"},
+    "n_samples": {"type": "integer"},
+    "n_variant_clusters": {"type": "integer"},
+    "profile": {
+      "type": "array",
+      "description": "Top tokens of the normalised distribution over behaviour tokens (full vector stored as float32 array, path in 'vector_path')",
+      "items": {
+        "type": "object",
+        "required": ["token", "group", "p"],
+        "properties": {
+          "token": {"type": "string", "examples": ["capa:inject thread", "api_cat:registry", "api3:NtOpenKey>NtQueryValueKey>NtClose", "sig:antidebug_setunhandledexceptionfilter", "attack:T1027.002"]},
+          "group": {"enum": ["capa_capability", "api_category", "api_ngram", "cape_signature", "attack_technique"]},
+          "p": {"type": "number", "minimum": 0, "maximum": 1}
+        }
+      }
+    },
+    "vector_path": {"type": "string"},
+    "stability": {"type": "number", "description": "Eq. (12): 1 - mean pairwise Jensen-Shannon divergence (base 2) across variant clusters"},
+    "drift": {
+      "type": "object",
+      "required": ["js_to_previous", "p_value", "alarm"],
+      "properties": {
+        "js_to_previous": {"type": ["number", "null"]},
+        "p_value": {"type": ["number", "null"], "description": "Permutation test, 1,000 permutations of sample-to-task assignment"},
+        "alarm": {"type": "boolean", "description": "True if Holm-adjusted p < 0.01"}
+      }
+    },
+    "label": {"const": "observed-derived", "description": "Profiles are computed from observed samples only; synthetic replay never enters a profile"},
+    "model_version_hash": {"type": "string"},
+    "ledger_entry_hash": {"type": "string"}
+  }
+}
