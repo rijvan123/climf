@@ -1,0 +1,7 @@
+attack,trials,detected,detected_with_anchor,localised
+delete,5000,1.0,1.0,1.0
+field_edit,5000,1.0,1.0,1.0
+insert_forged,5000,1.0,1.0,1.0
+payload_substitution,5000,1.0,1.0,1.0
+swap,5000,1.0,1.0,1.0
+truncate_tail,5000,0.0,1.0,

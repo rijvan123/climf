@@ -1,0 +1,31 @@
+stream,metric,climf,other,other_value,diff_pp,rel_pct,ci_lo_pp,ci_hi_pp,p,dz,better,label,p_holm,significant_holm_0.05
+D1,A_T,0.458,MalCL-style GAN replay,0.448,1.0,2.1,-7.5,7.3,0.832,0.1,CLIMF,measured,1.0,False
+D1,F,0.135,MalCL-style GAN replay,0.158,-2.3,-14.4,-8.3,4.9,0.582,-0.27,CLIMF,measured,1.0,False
+D1,AUT_F1,0.303,MalCL-style GAN replay,0.186,11.7,62.7,10.4,12.7,6.5e-05,7.75,CLIMF,measured,0.00013,True
+D1,ZD_AUROC,0.453,MalCL-style GAN replay,0.531,-7.8,-14.7,-10.2,-5.0,0.00702,-2.28,MalCL-style GAN replay,measured,0.00702,True
+D1,OSCR,0.184,MalCL-style GAN replay,0.175,0.9,5.1,-0.3,2.1,0.273,0.57,CLIMF,measured,0.273,False
+D1,A_T,0.458,MADAR-style replay,0.489,-3.1,-6.4,-11.1,3.8,0.5,-0.33,MADAR-style replay,measured,1.0,False
+D1,F,0.135,MADAR-style replay,0.138,-0.3,-2.0,-5.7,6.0,0.937,-0.04,CLIMF,measured,1.0,False
+D1,AUT_F1,0.303,MADAR-style replay,0.232,7.1,30.5,6.2,8.1,0.000243,5.55,CLIMF,measured,0.000243,True
+D1,ZD_AUROC,0.453,MADAR-style replay,0.529,-7.6,-14.4,-9.5,-5.9,0.0014,-3.52,MADAR-style replay,measured,0.0028,True
+D1,OSCR,0.184,MADAR-style replay,0.201,-1.7,-8.4,-2.7,-0.9,0.0321,-1.44,MADAR-style replay,measured,0.0642,False
+D1,ZD_AUROC_taskmean,0.453,CADE-style drift detector,0.357,9.6,26.7,7.7,11.6,0.00118,3.69,CLIMF,measured,0.00118,True
+D2,A_T,0.344,MalCL-style GAN replay,0.437,-9.3,-21.3,-15.6,-1.3,0.0811,-1.04,MalCL-style GAN replay,measured,0.0811,False
+D2,F,0.482,MalCL-style GAN replay,0.174,30.8,176.9,19.9,40.4,0.00635,2.34,MalCL-style GAN replay,measured,0.0116,True
+D2,AUT_F1,0.266,MalCL-style GAN replay,0.18,8.6,47.5,7.6,9.6,0.000125,6.57,CLIMF,measured,0.000125,True
+D2,ZD_AUROC,0.619,MalCL-style GAN replay,0.647,-2.8,-4.3,-4.3,-1.3,0.031,-1.46,MalCL-style GAN replay,measured,0.062,False
+D2,OSCR,0.35,MalCL-style GAN replay,0.274,7.6,27.6,6.2,8.9,0.00069,4.24,CLIMF,measured,0.00138,True
+D2,A_T,0.344,MADAR-style replay,0.485,-14.1,-29.0,-20.7,-7.5,0.0215,-1.64,MADAR-style replay,measured,0.043,True
+D2,F,0.482,MADAR-style replay,0.135,34.7,258.1,23.6,45.3,0.00582,2.4,MADAR-style replay,measured,0.0116,True
+D2,AUT_F1,0.266,MADAR-style replay,0.189,7.7,40.6,7.2,8.2,1.08e-05,12.18,CLIMF,measured,2.16e-05,True
+D2,ZD_AUROC,0.619,MADAR-style replay,0.627,-0.8,-1.2,-2.1,0.3,0.331,-0.49,MADAR-style replay,measured,0.331,False
+D2,OSCR,0.35,MADAR-style replay,0.283,6.7,23.7,5.0,8.3,0.00228,3.1,CLIMF,measured,0.00228,True
+D2,ZD_AUROC_taskmean,0.619,CADE-style drift detector,0.531,8.8,16.7,1.4,15.9,0.0998,0.95,CLIMF,measured,0.0998,False
+D4,A_T,0.738,MalCL-style GAN replay,0.863,-12.5,-14.5,-29.5,-3.5,0.213,-0.66,MalCL-style GAN replay,measured,0.426,False
+D4,F,0.192,MalCL-style GAN replay,0.066,12.6,190.5,2.4,32.0,0.264,0.58,MalCL-style GAN replay,measured,0.51,False
+D4,A_T,0.738,MADAR-style replay,0.859,-12.2,-14.1,-29.2,-3.1,0.225,-0.64,MADAR-style replay,measured,0.426,False
+D4,F,0.192,MADAR-style replay,0.066,12.6,192.5,2.6,31.7,0.255,0.59,MADAR-style replay,measured,0.51,False
+D4dyn,A_T,0.603,MalCL-style GAN replay,0.651,-4.8,-7.4,-8.4,-1.3,0.079,-1.05,MalCL-style GAN replay,measured,0.123,False
+D4dyn,F,0.184,MalCL-style GAN replay,0.155,2.8,18.1,0.0,6.5,0.228,0.64,MalCL-style GAN replay,measured,0.456,False
+D4dyn,A_T,0.603,MADAR-style replay,0.627,-2.4,-3.9,-3.9,-0.7,0.0616,-1.15,MADAR-style replay,measured,0.123,False
+D4dyn,F,0.184,MADAR-style replay,0.184,-0.0,-0.1,-2.5,2.7,0.991,-0.01,CLIMF,measured,0.991,False
