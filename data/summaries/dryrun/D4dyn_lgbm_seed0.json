@@ -1,0 +1,55 @@
+{
+ "stream": "D4dyn",
+ "method": "lgbm",
+ "seed": 0,
+ "frac": 0.05,
+ "epochs": 3,
+ "alpha": 0.05,
+ "held_out_families": [],
+ "confirmed": [],
+ "time_to_discovery": {},
+ "acc_matrix": [
+  [
+   0.849933598937583,
+   NaN
+  ],
+  [
+   0.8539176626826029,
+   0.8793103448275862
+  ]
+ ],
+ "forgetting": {
+  "A_T": 0.8666140037550946,
+  "F": -0.003984063745019917,
+  "BWT": 0.003984063745019917
+ },
+ "aut_f1": NaN,
+ "aut_zd_auroc": NaN,
+ "per_task": [
+  {
+   "task": 1,
+   "n": 3764,
+   "train_seconds": 1.9,
+   "memory_mb": 20.618
+  },
+  {
+   "task": 2,
+   "n": 870,
+   "family_macro_f1_known": 0.4503272122272135,
+   "acc_known": 0.7034482758620689,
+   "det_auroc": 0.902725149511782,
+   "det_tpr": 0.6424116424116424,
+   "det_fpr": 0.05912596401028278,
+   "prec_pi1": 0.09889521308367846,
+   "prec_pi5": 0.3638066816385087,
+   "prec_pi10": 0.5469449601397838,
+   "n_known": 870,
+   "n_unknown": 0,
+   "n_zero_day_eq1": 0,
+   "train_seconds": 2.1,
+   "memory_mb": 25.385
+  }
+ ],
+ "seconds": 4.9,
+ "label": "measured (dry run)"
+}

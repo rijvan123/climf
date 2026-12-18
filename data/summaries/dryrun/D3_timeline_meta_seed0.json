@@ -1,0 +1,1 @@
+{"source_weights": {"detector": 0.25, "event_log": 0.25}, "threshold": 0.3, "seconds": 21.4, "frac": 0.05, "label": "measured (dry run)"}
